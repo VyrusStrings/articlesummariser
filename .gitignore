@@ -1,0 +1,47 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.log
+
+# --- Virtual environments ---
+venv/
+.venv/
+ENV/
+env/
+*VE_*/
+
+# --- Dependencies ---
+Pipfile.lock
+poetry.lock
+
+# --- Environment / secrets ---
+.env
+*.json
+*.key
+*.pem
+
+# --- Databases ---
+*.sqlite3
+db.sqlite3
+
+# --- Static / build ---
+staticfiles/
+collectstatic/
+dist/
+build/
+*.bak
+
+# --- Jupyter / notebooks ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
